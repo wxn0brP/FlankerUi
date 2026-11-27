@@ -12,7 +12,7 @@ header
   .html("<h1>Welcome</h1>")
   .on("click", () => alert("Header clicked!"));
 
-document.body.add(header);
+document.body.addChild(header);
 
 header.fadeIn();
 ```
@@ -32,4 +32,4 @@ Importing `'@wxn0brp/flanker-ui/html'` adds the following methods to `HTMLElemen
 - `.qi(selector)`: Alias for qs but returns HTMLInputElement.
 - `.fadeIn()`, `.fadeOut()`, `.fadeToggle()`: Perform fade animations.
 - `.fadeInP()`, `.fadeOutP()`: Promise version.
-- `.add(child)`, `.addUp(child)`: Append or prepend a child element.
+- `.addChild(child)`, `.addUp(child)`: Append or prepend a child element.

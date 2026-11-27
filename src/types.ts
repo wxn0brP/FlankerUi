@@ -24,7 +24,7 @@ declare global {
 		fadeInP(...args: any[]): Promise<HTMLElement>;
 		fadeOutP(...args: any[]): Promise<HTMLElement>;
 		fadeToggle(): HTMLElement;
-		add(child: HTMLElement): HTMLElement;
+		addChild(child: HTMLElement): HTMLElement;
 		addUp(child: HTMLElement): HTMLElement;
 		fade: boolean;
 		/**

@@ -161,7 +161,7 @@ const proto = {
 		return this;
 	},
 
-	add(this: HTMLElement, child: HTMLElement): HTMLElement {
+	addChild(this: HTMLElement, child: HTMLElement): HTMLElement {
 		this.appendChild(child);
 		return this;
 	},
