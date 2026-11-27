@@ -17,15 +17,15 @@
     },
     "devDependencies": {
         "@wxn0brp/biome": "*",
-        "@wxn0brp/event-emitter": "^0.0.7",
-        "@wxn0brp/vql-client": "^0.2.9",
+        "@wxn0brp/event-emitter": "^0.0.9",
+        "@wxn0brp/vql-client": "^0.3.1",
         "esbuild": "*",
         "tsc-alias": "^1",
-        "typescript": "^6"
+        "typescript": "^7"
     },
     "peerDependencies": {
-        "@wxn0brp/event-emitter": "^0.0.7",
-        "@wxn0brp/vql-client": "^0.2.9"
+        "@wxn0brp/event-emitter": "^0.0.9",
+        "@wxn0brp/vql-client": "^0.3.1"
     },
     "peerDependenciesMeta": {
         "@wxn0brp/event-emitter": {
